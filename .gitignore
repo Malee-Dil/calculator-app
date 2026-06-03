@@ -1,0 +1,10 @@
+# Backend
+demo/target/
+demo/.idea/
+demo/*.iml
+demo/.mvn/wrapper/maven-wrapper.jar
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
